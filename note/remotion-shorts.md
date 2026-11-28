@@ -15,6 +15,12 @@ thumbnail: './remotion-shorts-4.png'
 
 제가 한 건 주제를 "블로그 홍보"로 정하고, 문구는 알아서 쓰라고 한 것, 다 나온 다음에 "배경음악도 넣어줘" 한 줄 보탠 게 전부예요. 나머지는 Claude Code가 했어요. 그래도 뭘 했는지는 알고 넘어가고 싶어서, 만들어진 코드를 뜯어보며 정리해 봤어요.
 
+일단 결과물부터요. 이 아이가 만들어 준 제 블로그 홍보 영상이에요.
+
+<video src="/videos/remotion-shorts.mp4" poster="/videos/remotion-shorts-poster.png" controls playsinline preload="metadata" style="display: block; width: 100%; max-width: 360px; margin: 1.5em auto; border-radius: 12px;"></video>
+
+*24초, 세로 쇼츠. 배경음악까지 전부 코드로 만들어졌어요.*
+
 ## Remotion이 영상을 만드는 방식
 
 코드를 열어 보고 제일 먼저 놀란 건, 영상이 그냥 React 컴포넌트라는 점이었어요.
