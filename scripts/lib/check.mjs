@@ -106,7 +106,7 @@ function checkFile(file, categories, usedImages) {
 	}
 
 	// 카테고리
-	if (data.category === undefined) warn(`category가 없어서 '기타'로 분류돼요. (${categories.join(' / ')})`);
+	if (data.category === undefined) warn(`category가 없어서 '이것저것'으로 분류돼요. (${categories.join(' / ')})`);
 	else if (!categories.includes(data.category))
 		error(`category '${data.category}' 는 없는 카테고리예요. ${categories.join(' / ')} 중 하나로 써 주세요.`);
 

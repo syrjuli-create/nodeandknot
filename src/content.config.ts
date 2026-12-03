@@ -21,7 +21,7 @@ const blog = defineCollection({
 			heroImage: z.optional(image()),
 			// 목록에만 쓰는 썸네일. 없으면 heroImage를 쓴다. (글 본문 위에는 나오지 않음)
 			thumbnail: z.optional(image()),
-			category: z.enum(categoryNames).default('기타'),
+			category: z.enum(categoryNames).default('이것저것'),
 			// 글 하단에 #태그로 표시된다. 예: tags: ['코바늘', '버킷백']
 			tags: z.array(z.string()).default([]),
 			// true면 npm run dev에서만 보이고 배포(build)에서는 빠진다.
