@@ -3,6 +3,7 @@ title: '낭만적인 겨울 제주도 여행'
 description: '돈은 없지만 가기로 한 겨울 제주. 차 없는 첫날 저녁을 AI한테 물어보고, 연돈까지 계획해 본 출발 전 이야기'
 pubDate: '2026-12-03'
 category: '이것저것'
+thumbnail: './jeju-winter.webp'
 tags: ['제주도', '겨울여행', '가족여행', '중문', '연돈', 'AI']
 ---
 
